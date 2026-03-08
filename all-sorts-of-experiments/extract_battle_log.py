@@ -1,7 +1,7 @@
 from pathlib import Path
 from bs4 import BeautifulSoup
 
-file_path = Path(f'C:\\Users\\Erik\\Desktop\\pkmn-battle-log\\html.txt')
+file_path = Path(f'C:\\Users\\Nutzer\\PycharmProjects\\pokemon-gen1-ai\\sample_html\\arx_md vs. Schorero - Showdown!.htm')
 
 with open(file_path, "r", encoding="utf-8") as f:
     soup = BeautifulSoup(f, "html.parser")
