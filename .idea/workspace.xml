@@ -4,22 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f0ea2def-702b-42cf-ad86-04ee50c4b1b2" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/pokemon-gen1-ai.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/EvaluateFinishedBattle/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/EvaluateFinishedBattle/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/EvaluateFinishedBattle/tools.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/all-sorts-of-experiments/extract_battle_log.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/all-sorts-of-experiments/sample-logs/Schorero vs. Iranteamo - Showdown!.htm" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/all-sorts-of-experiments/sample-logs/Schorero vs. Pokestop_Retro21 - Showdown!.htm" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/all-sorts-of-experiments/sample-logs/test.tt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/global_config.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+    <list default="true" id="f0ea2def-702b-42cf-ad86-04ee50c4b1b2" name="Changes" comment="Feature: Extracting battle-log from html-file.">
+      <change afterPath="$PROJECT_DIR$/all-sorts-of-experiments/playing_grounds.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/all-sorts-of-experiments/extract_battle_log.py" beforeDir="false" afterPath="$PROJECT_DIR$/all-sorts-of-experiments/extract_battle_log.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/all-sorts-of-experiments/sample-logs/test.tt" beforeDir="false" afterPath="$PROJECT_DIR$/all-sorts-of-experiments/handle_battle_logs.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,7 +38,10 @@
   "keyToString": {
     "Python.battle_log_to_list.executor": "Run",
     "Python.extract_battle_log.executor": "Run",
+    "Python.handle_battle_logs.executor": "Run",
+    "Python.playing_grounds.executor": "Run",
     "Python.tools.executor": "Run",
+    "Python.tools_exception_classes.executor": "Run",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "master",
@@ -78,6 +70,30 @@
       <option name="presentableId" value="Default" />
       <updated>1768371544182</updated>
     </task>
+    <task id="LOCAL-00001" summary="Feature: Extracting battle-log from html-file.">
+      <option name="closed" value="true" />
+      <created>1772000388923</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1772000388923</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Feature: Extracting battle-log from html-file." />
+    <option name="LAST_COMMIT_MESSAGE" value="Feature: Extracting battle-log from html-file." />
   </component>
 </project>
