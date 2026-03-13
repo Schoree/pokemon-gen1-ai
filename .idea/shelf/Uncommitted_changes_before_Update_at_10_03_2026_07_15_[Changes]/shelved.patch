@@ -1,0 +1,33 @@
+Index: all-sorts-of-experiments/extract_battle_log.py
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>from pathlib import Path\r\nfrom bs4 import BeautifulSoup\r\n\r\nfile_path = Path(f'C:\\\\Users\\\\Erik\\\\Desktop\\\\pkmn-battle-log\\\\html.txt')\r\n\r\nwith open(file_path, \"r\", encoding=\"utf-8\") as f:\r\n    soup = BeautifulSoup(f, \"html.parser\")\r\n\r\n# Find the first div with both classes: inner and message-log\r\ndiv = soup.find(\"div\", class_=\"inner message-log\")\r\n\r\nresult = [tag.text for tag in div]\r\nfor rr in result:\r\n    print (rr)\r\n\r\n# separate by turns:\r\nturn_events = []\r\nfor line in result:\r\n    if line[0:3] == 'Turn':\r\n        turn_events = []\r\n    elif line:\r\n        turn_events.append(line)\r\n\r\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/all-sorts-of-experiments/extract_battle_log.py b/all-sorts-of-experiments/extract_battle_log.py
+--- a/all-sorts-of-experiments/extract_battle_log.py	(revision dc3f18462f23bc2d5e3aa9aeb1b69819d6c41190)
++++ b/all-sorts-of-experiments/extract_battle_log.py	(date 1773123359473)
+@@ -20,4 +20,3 @@
+         turn_events = []
+     elif line:
+         turn_events.append(line)
+-
+Index: all-sorts-of-experiments/rules_exp.py
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/all-sorts-of-experiments/rules_exp.py b/all-sorts-of-experiments/rules_exp.py
+new file mode 100644
+--- /dev/null	(date 1773123359460)
++++ b/all-sorts-of-experiments/rules_exp.py	(date 1773123359460)
+@@ -0,0 +1,7 @@
++import re
++
++## real
++
++line_eval_rules = {
++    (lambda l: re.search('^battle started between.*'))
++}
+\ No newline at end of file

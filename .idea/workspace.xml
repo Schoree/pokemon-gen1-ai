@@ -4,10 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f0ea2def-702b-42cf-ad86-04ee50c4b1b2" name="Changes" comment="Update: more training data">
+    <list default="true" id="f0ea2def-702b-42cf-ad86-04ee50c4b1b2" name="Changes" comment="WIP: developping rules for line-analysis">
+      <change afterPath="$PROJECT_DIR$/EvaluateFinishedBattle/BattleData.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/pokemon-gen1-ai.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/pokemon-gen1-ai.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/EvaluateFinishedBattle/line_rules.py" beforeDir="false" afterPath="$PROJECT_DIR$/EvaluateFinishedBattle/line_rules.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/EvaluateFinishedBattle/substeps.py" beforeDir="false" afterPath="$PROJECT_DIR$/EvaluateFinishedBattle/substeps.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/global_config.py" beforeDir="false" afterPath="$PROJECT_DIR$/global_config.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,20 +25,13 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Schoree"
-  }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Schoree/pokemon-gen1-ai.git",
-    "accountId": "fabaf8a8-adf8-4e07-b4be-af2a9f7ebcd6"
-  }
-}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4
 }</component>
@@ -45,31 +41,129 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python.battle_log_to_list.executor&quot;: &quot;Run&quot;,
-    &quot;Python.extract_battle_log.executor&quot;: &quot;Run&quot;,
-    &quot;Python.handle_battle_logs.executor&quot;: &quot;Run&quot;,
-    &quot;Python.playing_grounds.executor&quot;: &quot;Run&quot;,
-    &quot;Python.substeps.executor&quot;: &quot;Run&quot;,
-    &quot;Python.tools.executor&quot;: &quot;Run&quot;,
-    &quot;Python.tools_exception_classes.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;log-data-preprocessing&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Erik/PycharmProjects/pokemon-gen1-ai/all-sorts-of-experiments/sample-logs&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.battle_log_to_list.executor": "Run",
+    "Python.extract_battle_log.executor": "Run",
+    "Python.handle_battle_logs.executor": "Run",
+    "Python.line_rules.executor": "Run",
+    "Python.playing_grounds.executor": "Run",
+    "Python.substeps.executor": "Run",
+    "Python.tools.executor": "Run",
+    "Python.tools_exception_classes.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "log-data-preprocessing",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/Erik/PycharmProjects/pokemon-gen1-ai/all-sorts-of-experiments/sample-logs"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Erik\PycharmProjects\pokemon-gen1-ai\all-sorts-of-experiments\sample-logs" />
     </key>
   </component>
+  <component name="RunManager" selected="Python.line_rules">
+    <configuration name="handle_battle_logs" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="pokemon-gen1-ai" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.12 (pokemon-gen1-ai)" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/all-sorts-of-experiments" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/all-sorts-of-experiments/handle_battle_logs.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="line_rules" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="pokemon-gen1-ai" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/EvaluateFinishedBattle" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/EvaluateFinishedBattle/line_rules.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="true" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="playing_grounds" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="pokemon-gen1-ai" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/all-sorts-of-experiments" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/all-sorts-of-experiments/playing_grounds.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="substeps" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="pokemon-gen1-ai" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.12 (pokemon-gen1-ai)" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/EvaluateFinishedBattle" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/EvaluateFinishedBattle/substeps.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.line_rules" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-975db3bf15a3-31b6be0877a2-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-241.18034.82" />
+        <option value="bundled-python-sdk-50da183f06c8-d3b881c8e49f-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-233.13135.95" />
       </set>
     </attachedChunks>
   </component>
@@ -90,13 +184,13 @@
       <option name="project" value="LOCAL" />
       <updated>1772000388923</updated>
     </task>
-    <task id="LOCAL-00002" summary="Update: more training data">
+    <task id="LOCAL-00002" summary="WIP: developping rules for line-analysis">
       <option name="closed" value="true" />
-      <created>1772981013160</created>
+      <created>1773209013745</created>
       <option name="number" value="00002" />
       <option name="presentableId" value="LOCAL-00002" />
       <option name="project" value="LOCAL" />
-      <updated>1772981013160</updated>
+      <updated>1773209013745</updated>
     </task>
     <option name="localTasksCounter" value="3" />
     <servers />
@@ -114,7 +208,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Feature: Extracting battle-log from html-file." />
-    <MESSAGE value="Update: more training data" />
-    <option name="LAST_COMMIT_MESSAGE" value="Update: more training data" />
+    <MESSAGE value="WIP: developping rules for line-analysis" />
+    <option name="LAST_COMMIT_MESSAGE" value="WIP: developping rules for line-analysis" />
   </component>
 </project>
