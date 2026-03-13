@@ -41,7 +41,7 @@ def split_log_by_turn(battle_log: list[str]):
     return turns, turn_counter - 1
 
 if __name__ == '__main__':
-    result = (get_battle_log(Path(f'C:\\Users\\Nutzer\\PycharmProjects\\pokemon-gen1-ai\\sample_html\\arx_md vs. Schorero - Showdown!.htm')))
+    result = (get_battle_log(Path(f'C:/Users/Erik/PycharmProjects/pokemon-gen1-ai/sample_html/arx_md vs. Schorero - Showdown!.htm')))
     print (result)
     print()
     turn_logs, n_turns = split_log_by_turn(result)
