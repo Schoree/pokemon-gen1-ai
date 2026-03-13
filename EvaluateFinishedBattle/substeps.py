@@ -4,6 +4,7 @@ import re
 from bs4 import BeautifulSoup
 
 from EvaluateFinishedBattle.tools_exception_classes import BattleLogNotFoundError
+from global_config import technical_test_data
 
 
 def get_battle_log(file_path: Path):
